@@ -60,6 +60,11 @@ BuildRequires:	pkgconfig(libarchive)
 BuildRequires:	pkgconfig(json-c)
 Obsoletes:	%{libname} < 0.155
 %if %{with compat32}
+# clang -m32 links compiler-rt from the i686 cross toolchain.
+BuildRequires:	cross-i686-openmandriva-linux-gnu-clang
+BuildRequires:	cross-i686-openmandriva-linux-gnu-libc
+BuildRequires:	cross-i686-openmandriva-linux-gnu-binutils
+BuildRequires:	cross-i686-openmandriva-linux-gnu-gcc
 BuildRequires:	gcc
 BuildRequires:	libc6
 BuildRequires:	devel(libarchive)
