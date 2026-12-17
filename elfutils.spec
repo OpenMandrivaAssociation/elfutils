@@ -35,7 +35,7 @@
 
 Summary:	A collection of utilities and DSOs to handle compiled objects
 Name:		elfutils
-Version:	0.195
+Version:	0.197
 Release:	1
 License:	GPLv2+
 Group:		Development/Other
